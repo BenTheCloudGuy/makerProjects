@@ -1,0 +1,445 @@
+{
+  "status": "Printable enclosure prototype; physical fit and slicing are unverified",
+  "printer": "Bambu Lab H2S",
+  "build_volume_mm": [
+    340.0,
+    320.0,
+    340.0
+  ],
+  "specification": "https://bambulab.com/en-us/h2s/tech-specs",
+  "assembly_width_mm": 380.0,
+  "lcd_active_area_mm": [
+    182.88,
+    137.16
+  ],
+  "parts": [
+    {
+      "part": "lower-body-left",
+      "quantity": 1,
+      "print_x_mm": 334.103,
+      "print_y_mm": 190.0,
+      "print_z_mm": 97.43,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "lower-body-right",
+      "quantity": 1,
+      "print_x_mm": 334.103,
+      "print_y_mm": 190.0,
+      "print_z_mm": 97.43,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "upper-body-left",
+      "quantity": 1,
+      "print_x_mm": 195.593,
+      "print_y_mm": 239.857,
+      "print_z_mm": 190.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "upper-body-right",
+      "quantity": 1,
+      "print_x_mm": 195.593,
+      "print_y_mm": 239.857,
+      "print_z_mm": 190.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "centered-lcd-bezel",
+      "quantity": 1,
+      "print_x_mm": 210.0,
+      "print_y_mm": 154.0,
+      "print_z_mm": 12.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#383d42"
+    },
+    {
+      "part": "left-control-panel",
+      "quantity": 1,
+      "print_x_mm": 48.0,
+      "print_y_mm": 154.0,
+      "print_z_mm": 2.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#383d42"
+    },
+    {
+      "part": "right-dual-drive-panel",
+      "quantity": 1,
+      "print_x_mm": 64.0,
+      "print_y_mm": 154.0,
+      "print_z_mm": 2.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#383d42"
+    },
+    {
+      "part": "backplate-combined",
+      "quantity": 1,
+      "print_x_mm": 312.0,
+      "print_y_mm": 60.0,
+      "print_z_mm": 10.114,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "keyboard-fascia-left",
+      "quantity": 1,
+      "print_x_mm": 186.7,
+      "print_y_mm": 115.3,
+      "print_z_mm": 2.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    },
+    {
+      "part": "keyboard-fascia-right",
+      "quantity": 1,
+      "print_x_mm": 186.7,
+      "print_y_mm": 115.3,
+      "print_z_mm": 2.0,
+      "watertight": true,
+      "connected_bodies": 1,
+      "material_color": "#c9bea6"
+    }
+  ],
+  "fasteners": [
+    {
+      "joint": "lower-center",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0,
+        80,
+        7.705
+      ]
+    },
+    {
+      "joint": "lower-center",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0,
+        125,
+        7.705
+      ]
+    },
+    {
+      "joint": "lower-center",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0,
+        220,
+        7.705
+      ]
+    },
+    {
+      "joint": "upper-center-roof-front",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0.0,
+        134.13511688548581,
+        262.81616514568293
+      ]
+    },
+    {
+      "joint": "upper-center-roof-rear",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0.0,
+        214.13511688548581,
+        250.07756094979447
+      ]
+    },
+    {
+      "joint": "upper-center-rear-low",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0.0,
+        263.22508926776254,
+        139.45828162589757
+      ]
+    },
+    {
+      "joint": "upper-center-rear-high",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0.0,
+        255.30704875904843,
+        219.45828162589757
+      ]
+    },
+    {
+      "joint": "upper-center-front-low",
+      "screw": "M3 x 25 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        0.0,
+        47.731600291431945,
+        93.73937024885444
+      ]
+    },
+    {
+      "joint": "upper-to-lower-side--1-105",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -190.0,
+        105.0,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-side--1-240",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -190.0,
+        240.0,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-side-1-105",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        190.0,
+        105.0,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-side-1-240",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        190.0,
+        240.0,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-rear--151.25",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -151.25,
+        276.52024493641073,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-rear--63.75",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -63.75,
+        276.52024493641073,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-rear-63.75",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        63.75,
+        276.52024493641073,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "upper-to-lower-rear-151.25",
+      "screw": "M3 x 20 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        151.25,
+        276.52024493641073,
+        91.43
+      ],
+      "access": "From the outside into an integral rounded base tower"
+    },
+    {
+      "joint": "centered-lcd-bezel",
+      "screw": "M3 x 8 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -99.0,
+        49.64173024576818,
+        104.57225553198873
+      ],
+      "access": "From inside the case into blind bezel posts",
+      "nut_loading": "Side-load the bezel-post nuts before fitting the bezel"
+    },
+    {
+      "joint": "centered-lcd-bezel",
+      "screw": "M3 x 8 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        -99.0,
+        73.60517876380457,
+        240.47572544767345
+      ],
+      "access": "From inside the case into blind bezel posts",
+      "nut_loading": "Side-load the bezel-post nuts before fitting the bezel"
+    },
+    {
+      "joint": "centered-lcd-bezel",
+      "screw": "M3 x 8 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        99.0,
+        49.64173024576818,
+        104.57225553198873
+      ],
+      "access": "From inside the case into blind bezel posts",
+      "nut_loading": "Side-load the bezel-post nuts before fitting the bezel"
+    },
+    {
+      "joint": "centered-lcd-bezel",
+      "screw": "M3 x 8 socket head",
+      "nut": "M3 hex",
+      "position_mm": [
+        99.0,
+        73.60517876380457,
+        240.47572544767345
+      ],
+      "access": "From inside the case into blind bezel posts",
+      "nut_loading": "Side-load the bezel-post nuts before fitting the bezel"
+    }
+  ],
+  "rear_port_bay": {
+    "plate_width_height_thickness_mm": [
+      312,
+      60,
+      3
+    ],
+    "openings": [
+      "two keystones",
+      "IEC inlet and its original mounting holes"
+    ],
+    "keystone_source": "STL/3-Key-Jack.stl; original socket frame copied without scaling",
+    "iec_source": "STL/backplate-power_PCBWay Community.stl; original aperture and mount spacing",
+    "attachment": "One flush glue-in plate; no divider, plate screw tabs or Raspberry Pi openings",
+    "adhesive_gap_mm": 0.1
+  },
+  "speakers": {
+    "source": "STL/upper-body-tr_PCBWay Community.stl",
+    "method": "Original four-mount solids and 11 grille contours rigidly aligned on flat carriers",
+    "grille_slots_per_side": 11,
+    "reference": "https://decmini.tin.cat/build/guide/",
+    "fit": "Original 65 mm speaker design; actual speaker fit remains unverified"
+  },
+  "psu_platform": {
+    "width_depth_mm": [
+      150.0,
+      130.0
+    ],
+    "center_xy_mm": [
+      -95.0,
+      160.0
+    ],
+    "top_z_mm": 12.0,
+    "attachment": "Integral flat pad; no hardware-specific holes"
+  },
+  "keyboard": {
+    "insert_mm": [
+      317.5,
+      101.6
+    ],
+    "source": "User measured 12.5 x 4 inches",
+    "center_xy_mm": [
+      -11.25,
+      6.0
+    ],
+    "seat_opening_mm": [
+      318.5,
+      102.6
+    ],
+    "clearance_per_side_mm": 0.5,
+    "seat_floor_z_mm": 4.2,
+    "fascia": "Two separate removable drop-in trim pieces on a perimeter ledge",
+    "fascia_bottom_z_mm": 7.455,
+    "status": "Shallow locating pocket; PCB underside, depth and retention are unverified"
+  },
+  "cartridge": {
+    "orientation": "Upright, label faces sideways, slot runs front-to-back",
+    "planning_envelope_width_height_thickness_mm": [
+      82,
+      98,
+      20
+    ],
+    "source": "https://nfggames.com/forum2/index.php?topic=1266.0",
+    "source_measurement_height_width_thickness_mm": [
+      97,
+      81,
+      20
+    ],
+    "center_xy_mm": [
+      165.0,
+      -6.0
+    ],
+    "slot_world_x_y_mm": [
+      22.0,
+      84.0
+    ],
+    "well_top_z_mm": 28,
+    "well_floor_z_mm": 4.2,
+    "status": "Planning envelope with allowance; not a universal cartridge standard",
+    "rfid": "No electrical connector; cartridge shell, tag and reader mounts are future work"
+  },
+  "joint_design": {
+    "clearance_bore_mm": 3.4,
+    "nut_pocket_across_flats_mm": 5.8,
+    "center_joint_screw_head_counterbore_mm": 6.2,
+    "upper_lower_access": "Eight outside screws: four side and four rear; no underside service holes",
+    "upper_lower_towers": "Rounded D-profile towers integral with the base",
+    "tower_support": "2:1 rise-to-inward ramp, rounded cap, teardrop bore and point-up hex pocket",
+    "mating_edge": "Upper and base split from one continuous outer profile at Z=81.43 mm",
+    "tray_feature_boundary": "Clipped 0.5 mm inside the shared case floor outline at Z=3 mm",
+    "case_seam": "Separate printable halves; legacy raised rear center web removed",
+    "bezel": "Rounded inward return, 12 mm overall depth; 9-inch active opening retained",
+    "screen_bezel_mount": "Four rear-access M3 x 8 screws into blind posts with side-loaded nuts",
+    "side_panel_mounts": "Separate glue-on covers, visible faces recessed 3 mm"
+  },
+  "limitations": [
+    "No LCD, drives, keyboard, switch bodies or pretend electronics are in this assembly.",
+    "The separate layout 3MF includes REFERENCE objects that must not be printed.",
+    "Keyboard reference height and key shapes are illustrative, not measured.",
+    "Existing keyboard pegs and the raised logo are removed within the new seating pocket.",
+    "The first lower-center joint is behind the keyboard pocket at Y=80 mm.",
+    "Cartridge compatibility, keyboard retention, USB clearance and RFID placement are unverified.",
+    "Legacy interior details are retained inside a shared parametric outer shell; rounded towers extend above the split.",
+    "The original speaker, keystone and IEC features are reused without scaling; actual hardware fit is unverified.",
+    "The generic PSU pad has no verified supply dimensions or mounting pattern.",
+    "Keyboard fascia is a located drop-in prototype; final retention is unverified.",
+    "LCD module, drive and switch openings are still provisional hardware envelopes.",
+    "Slicing, support strategy, screw length and printed fit are unverified.",
+    "The 3MF is an assembled viewing model, not an arranged or sliced Bambu project.",
+    "The original source STLs and original colored assembly are unchanged."
+  ]
+}

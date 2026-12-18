@@ -1,0 +1,76 @@
+{
+  "status": "Visual concept only; hardware fit and mounting are unverified",
+  "width_mm": 380.0,
+  "previous_nominal_width_mm": 355.0,
+  "lcd_active_area_mm": [
+    182.88,
+    137.16
+  ],
+  "lcd_center_x_mm": 0,
+  "lcd_center_height_mm": 174.0,
+  "drive_orientation": "Two vertical 3.5-inch drives side by side",
+  "provisional_drive_housing_mm": [
+    28,
+    104,
+    146
+  ],
+  "controls": [
+    "brightness rotary",
+    "contrast rotary",
+    "power rocker",
+    "reset"
+  ],
+  "source": "Original lower tray plus a replacement parametric build123d upper shell",
+  "upper_shell": {
+    "construction": "One hollow solid with integrated front, top, sides and rear",
+    "wall_mm": 3.0,
+    "brep_valid": true,
+    "solid_count": 1,
+    "mesh_watertight": true
+  },
+  "limitations": [
+    "The original lower tray is widened in X for visualization.",
+    "The upper shell replaces all original upper-body and display-cutout meshes.",
+    "Mounts, fasteners and the upper-to-lower seam are not engineered for printing.",
+    "LCD module housing, hardware mounts, drive clearance and wiring are unverified.",
+    "Keyboard and drive geometry are illustrative hardware envelopes.",
+    "Original STLs and the original colored assembly are unchanged."
+  ],
+  "objects": [
+    "lower_body",
+    "continuous-rounded-upper-shell",
+    "centered-lcd-bezel",
+    "9-inch-4-by-3-active-display",
+    "left-control-panel",
+    "right-dual-drive-panel",
+    "brightness-knob-base",
+    "brightness-rotary-knob",
+    "brightness-indicator",
+    "contrast-knob-base",
+    "contrast-rotary-knob",
+    "contrast-indicator",
+    "power-switch-surround",
+    "red-power-rocker",
+    "power-on-mark",
+    "reset-surround",
+    "reset-button",
+    "drive-1-provisional-housing",
+    "drive-1-3-5-inch-face",
+    "drive-1-disk-slot",
+    "drive-1-slot-edge",
+    "drive-1-eject-button",
+    "drive-1-activity-led",
+    "drive-2-provisional-housing",
+    "drive-2-3-5-inch-face",
+    "drive-2-disk-slot",
+    "drive-2-slot-edge",
+    "drive-2-eject-button",
+    "drive-2-activity-led",
+    "provisional-integrated-keyboard-base",
+    "provisional-keyboard-row-1",
+    "provisional-keyboard-row-2",
+    "provisional-keyboard-row-3",
+    "provisional-keyboard-row-4",
+    "provisional-keyboard-row-5"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "name": "01-bedplate",
+      "print_dimensions_mm": [
+        300.0,
+        150.0,
+        17.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 583397.044,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "02-spindle-support-left",
+      "print_dimensions_mm": [
+        24.0,
+        42.0,
+        58.9948
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 21633.927,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "02-spindle-support-right",
+      "print_dimensions_mm": [
+        24.0,
+        42.0,
+        58.9948
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 21633.927,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "03-guide-support-left",
+      "print_dimensions_mm": [
+        22.0,
+        24.0,
+        62.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 11718.362,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "03-guide-support-right",
+      "print_dimensions_mm": [
+        22.0,
+        24.0,
+        62.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 11718.362,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "04-mandrel-and-axle",
+      "print_dimensions_mm": [
+        57.987,
+        57.9935,
+        280.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 184870.241,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "05-cylinder-record",
+      "print_dimensions_mm": [
+        55.9875,
+        55.9937,
+        100.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 79342.966,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "06-guide-rail",
+      "print_dimensions_mm": [
+        7.9982,
+        7.9991,
+        288.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 14467.821,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "07-carriage-and-horn-socket",
+      "print_dimensions_mm": [
+        32.0,
+        89.9982,
+        62.9947
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 44561.963,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "08-reproducer-housing",
+      "print_dimensions_mm": [
+        41.9906,
+        41.9953,
+        32.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 13538.465,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "09-reproducer-face-ring",
+      "print_dimensions_mm": [
+        41.9906,
+        41.9953,
+        5.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 4279.279,
+      "minimum_print_z": 0.0
+    },
+    {
+      "name": "10-belt-pulley",
+      "print_dimensions_mm": [
+        45.9897,
+        45.9949,
+        10.0
+      ],
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_bodies": 1,
+      "volume_mm3": 13193.409,
+      "minimum_print_z": 0.0
+    }
+  ],
+  "collisions": [],
+  "failures": [],
+  "printer_volume": "unknown; not checked",
+  "physical_fit": "not verified",
+  "motion_and_fastening": "not designed or checked",
+  "3mf_warnings": [],
+  "3mf_objects": [
+    {
+      "name": "01-bedplate",
+      "max_vertex_difference_mm": 1.52587890625e-05,
+      "color": "#292d32"
+    },
+    {
+      "name": "02-spindle-support-left",
+      "max_vertex_difference_mm": 3.952777021450361e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "02-spindle-support-right",
+      "max_vertex_difference_mm": 3.952777021450361e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "03-guide-support-left",
+      "max_vertex_difference_mm": 6.106495129998063e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "03-guide-support-right",
+      "max_vertex_difference_mm": 6.106495129998063e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "04-mandrel-and-axle",
+      "max_vertex_difference_mm": 1.0640921958763362e-05,
+      "color": "#292d32"
+    },
+    {
+      "name": "05-cylinder-record",
+      "max_vertex_difference_mm": 5.760183401001678e-06,
+      "color": "#735444"
+    },
+    {
+      "name": "06-guide-rail",
+      "max_vertex_difference_mm": 5.765604079584208e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "07-carriage-and-horn-socket",
+      "max_vertex_difference_mm": 6.355248148450227e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "08-reproducer-housing",
+      "max_vertex_difference_mm": 8.391428815918028e-06,
+      "color": "#292d32"
+    },
+    {
+      "name": "09-reproducer-face-ring",
+      "max_vertex_difference_mm": 9.829125895467855e-06,
+      "color": "#b3b7bc"
+    },
+    {
+      "name": "10-belt-pulley",
+      "max_vertex_difference_mm": 5.211176586233618e-06,
+      "color": "#292d32"
+    }
+  ],
+  "record_measured_mm": {
+    "length": 100.0,
+    "outside_diameter": 56.000001905928194,
+    "bore_diameter": 45.9999980557935
+  },
+  "assembly_dimensions_mm": [
+    300.0,
+    150.0,
+    121.0
+  ],
+  "result": "PASS for static concept geometry only"
+}

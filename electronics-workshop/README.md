@@ -10,54 +10,94 @@ An open-top breadboard tray with an integrated rear **45-degree mounting ramp**.
 
 Viewed from the front:
 
-- Breadboards: **165 mm left-to-right x 145 mm front-to-back**, with power on the left and ESP32 on the right.
-- Rear ramp: **Raspberry Pi 3 Model B on the left**, ELEGOO UNO R4 WiFi on the right.
-- Both ramp-mounted boards are rotated in their own plane so the Pi USB/Ethernet connectors face left and the UNO USB/barrel-jack connectors face right.
+- Left tray: one **165 x 125 mm main breadboard assembly** with full-width +/− power rails along the front and rear edges.
+- Right lane: a **165 x 55 mm power breadboard** sits in front of the ramp under the multimeter, with 25.4 mm of space modeled behind the ramp for the adapter.
+- Rear ramp: **ELEGOO UNO R4 WiFi on the left**, **30-pin ESP32 expansion board to its right**, [SHNITPWR PSU](https://www.amazon.com/dp/B0F5Q4FSLH) above both, and [XL830L multimeter](https://www.amazon.com/dp/B0CXM242J1) on the far right.
+- The UNO R4 USB-C and barrel-power jack face the kit's left side. The ESP32 USB end still faces the upper ramp edge.
+- A 45-degree mount holds the hiBCTR I2C LCD1602 in front of the main breadboard, against the power-breadboard rail.
+
+**Rough draft, not a verified-fit print:** the [specified ESP32 breakout](https://www.amazon.com/dp/B0CYZWW78B)
+is listed as 63 x 66 x 10 mm with a 1.6 mm PCB. Its mounting-hole coordinates remain
+unverified. This draft assumes four holes 3 mm from each PCB edge: a 60 x 57 mm
+center grid with 3.2 mm printed bores. Confirm against the actual board before printing.
 
 | Design feature | Dimension |
 | --- | --- |
-| Printed body, width x depth x height | 190.00 x 224.57 x 61.90 mm, excluding electronics |
-| Adhesive breadboard pocket | 166 x 146 mm; 0.5 mm clearance on each side |
+| Printed body, width x depth x height | 254.00 x 299.10 x 119.53 mm, excluding electronics and removable parts |
+| Breadboard guides | 166 x 126 mm main pocket; 56 mm clear between the right side rails; one shared 3 mm divider with no gap between the areas |
 | Base / tray wall thickness | 3 mm |
-| Tray wall height | 6 mm above the pocket floor |
-| Ramp surface | 190 x 80 mm, tilted 45 degrees |
+| Tray wall height | 7 mm above the pocket floor, matching the breadboards |
+| Rear ramp | 254 mm wide x 161.5 mm nominal along the 45-degree face; ends at the multimeter's top edge along the slope |
 | Ramp thickness | 4 mm, with three integral support webs |
+| PSU footprint and mount | 117 x 50 mm body with two 9 x 39 mm mounting wings, 135 mm overall. The upper body edge is 5 mm below the crest along the slope. Four nominal Ø3.2 mm through-bores on a 129.8 x 25 mm grid. |
+| PSU lower supports | Two 14 mm-wide ledges under the body, clear of the mounting wings |
+| PSU cable clearance | 165 mm total across the ramp: 135 mm across the wings plus 15 mm at each end. The reserved envelope ends 7.5 mm before the modeled multimeter. Actual plug fit is unverified. |
+| Cable cutouts | 15 mm diameter through the ramp beside the PSU's left wing, with 1 mm clearance to its outer edge; 50 mm front-to-back x 15 mm high through the left rear wall, 5 mm above the compartment floor |
+| Power-feed opening | 57.15 mm wide in the ramp, directly below the meter; open down to the intact tray floor |
+| Multimeter stand slot | 45 mm wide × 5 mm along the ramp, centered over the lower ledges; centerline 95 mm upslope from their bearing edge |
 | Board standoff height | 6 mm normal to the ramp |
-| Gap between ramp-mounted PCB envelopes | 12 mm |
-| Pi mounting pattern | 58 x 49 mm; four 2.8 mm clearance bores for M2.5 hardware |
-| UNO mounting pattern | Four 3.2 mm clearance bores at the published UNO coordinates |
+| Controller placement | Both PCB mounting-plane centers are 45.32 mm above the base underside, halfway in height from the breadboard top to the PSU's lower edge |
+| Gap between ramp-mounted PCB envelopes | 15.04 mm |
+| LCD mount | 90 x 42 mm nominal face at 45 degrees; the right edge meets the outside face of the power-breadboard rail without overlapping it |
+| OpenWorkshops logo | Full wordmark, approximately 82 x 22 mm, raised 0.6 mm on the tray floor to the left of the LCD mount |
+| Slide-in rear cover | 247.4 x 116.53 mm; 2.6 mm plate, 7.6 mm thick including the holder tracks; top aligns with the ramp crest and both guides |
+| Rear cover seat | Full-width 3.2 mm channel between 3 mm-high lips; rear edge of the base is flush with the guides |
+| Rear divider wire pass-through | Existing two openings with their 7 mm center rib, plus a 16.4 mm-wide opening behind them. An 8 mm rib separates the new opening from the original pair. |
+| Detachable probe holder | 85 x 65 x 112 mm (width x depth x height), 70 mm deep including two dovetail rails; 79 x 59 x 109 mm usable interior |
+| ESP32 breakout mounting pattern | Provisional 60 x 57 mm grid; four 3.2 mm bores; actual fit unverified |
+| UNO mounting pattern | Published UNO coordinates with the connector edge facing left; four 3.2 mm clearance bores |
 
 ### CAD Files ###
 
+- [Mechanical dimension drawing (SVG)](doc/workshop-dimensions.svg) and [measurement notes](doc/workshop-dimensions.md) - base, mounting ramp, rear cover, and probe holder. No wiring.
 - [Printable STL](models/workshop_box.stl) - one body, millimeter scale.
 - [Editable STEP](models/workshop_box.step) - printable body only; no electronics.
+- [Rear cover STL](models/workshop_rear_cover.stl) and [STEP](models/workshop_rear_cover.step) - print separately.
+- [Probe holder STL](models/workshop_probe_holder.stl) and [STEP](models/workshop_probe_holder.step) - print separately.
 - [Body preview](models/workshop_box.png).
+- [Assembled rear preview](models/workshop_box_rear.png).
 - [Layout preview](models/workshop_box_layout.png) - illustrative electronics, not parts to print.
 - [Parametric build123d source](.github/cad/workshop_box.py) - dimensions and mounting coordinates used to generate the body.
 
 ![Workshop layout preview](models/workshop_box_layout.png)
 
-The layout preview uses simplified board/component envelopes. Breadboard thickness (9 mm), power-module height (18 mm), and ESP32 height (10 mm) are visualization parameters, not newly verified hardware measurements. The UNO preview is rectangular rather than its full irregular PCB contour. The printed part uses the sourced Pi/UNO hole patterns; power and ESP32 remain on the breadboard, with no separate screw fixtures.
+The layout preview uses simplified component envelopes. The PSU body thickness
+(35 mm) and wing thickness (2 mm) are illustrative. The nominal PSU mounting
+pattern uses a Ø3.2 mm bore; confirm its fit with the hardware. The LCD PCB
+(80 x 36 mm) and LCD screw pattern (74 x 30 mm) are
+provisional design values.
+The breadboard and meter dimensions come from the owner's measurements. The
+130 x 65 x 32 mm meter envelope ends at the crest along the slope, with no ramp
+beyond its top edge. The meter face rises above the crest due to its thickness;
+the installed probe holder sits 1.23 mm below the crest. The rear adapter and ESP32
+connector envelopes are illustrative. The UNO preview is rectangular rather than
+its full irregular PCB contour.
 
 ### Assembly and Printing ###
 
-1. Print the body with its flat base on the build plate. Its footprint requires at least 190 x 224.57 mm of usable build area, plus any brim or slicer margin.
-2. Seat the breadboard assembly in the pocket and attach it using its adhesive backing.
-3. Mount the Pi with four M2.5 screws and nuts, and the UNO with four M3 screws and nuts. The bores pass through both the 6 mm standoffs and 4 mm panel; 16 mm screws are a starting hardware choice, allowing for PCB thickness and nuts.
-4. Arrange the breadboard power supply on the left and ESP32 on the right, as shown.
+1. Confirm the provisional mounts and connector clearances before printing. The flat base requires at least 254 x 299.10 mm of usable build area, plus any brim or slicer margin.
+2. Seat the main assembly and its two rails in the left pocket. Place the narrow assembly between the right rails and slide it back through the floor-level opening below the meter. Confirm the adapter and plugs clear the opening before printing.
+3. The draft provides four nominal M3 clearance bores per board, through the 6 mm standoffs and 4 mm panel. Confirm the ESP32 PCB hole diameter and fastener length before selecting hardware. Mount the UNO with USB-C and barrel power facing left, and the ESP32 with USB facing up the ramp.
+4. Measure the existing PSU mounting points and confirm screw thread and allowable insertion depth before using the nominal holes. Do not drill the PSU housing. Seat the multimeter on its lower ledges and feed its stand through the slot. Confirm the stand fits and retains the meter before moving or tilting the kit.
+5. Check the LCD hole spacing and I2C backpack clearance before fastening the module to the front mount.
+6. Route cables between the rear bays through any of the three center-divider openings. Slide the cover straight down in the full-height guides until it bottoms in the channel. The lips capture the lower edge across the width so it cannot bow inward at the center.
+7. Print the holder upright and the rear cover flat with the tracks facing up, as oriented in the STL files. Slide the holder's two dovetail rails down into the tracks until they seat on the stops. The bin sits 0.3 mm above the bottom channel. Lift the holder straight off before removing the cover. No separate hardware or latch is used. Check the slicer preview and printed fit before use.
 
-The mounting panel has open access underneath for nuts and wiring. Printing tolerances, material, and slicer support decisions are not yet physically tested.
+The mounting panel has open access underneath for nuts and wiring when the rear cover is removed. The divider openings have 45-degree ceilings. Check the slicer preview for the 50 mm span over the left wall opening and for the fine logo strokes. Printed fit remains unverified.
 
 ### Geometry Verification ###
 
-The exported design passed the build123d MCP validity gate as **one watertight, manifold solid**, with no open or non-manifold mesh edges. Geometry checks verified:
+To regenerate the draft, submit the parametric source to build123d-mcp `execute`,
+register `result`, `rear_cover`, and `probe_holder` separately, then use
+`validate` before exporting each with `export`. Use `render_view` for previews.
+Each STL is one watertight mesh. CAD checks verified the rear footing, the common
+top height, the cover's capture and straight lift-out, and the holder's rail
+clearance, stops, and resistance to outward pull. CAD also verified the three divider openings, the LCD edge alignment with the rail, and the raised wordmark.
+Digital geometry checks do not establish physical fit.
 
-- An unobstructed 166 x 146 mm breadboard pocket.
-- Eight through-bores, with the expected coordinates, diameters, and 45-degree axes.
-- A 12 mm separation between the Pi and UNO preview boards.
-- No volumetric interference between the printed body and the illustrative hardware envelopes.
-
-The Pi mounting dimensions come from the [official Raspberry Pi 3 Model B mechanical drawing](https://pip-assets.raspberrypi.com/categories/520-raspberry-pi-3-model-b/documents/RP-008335-DS-1-raspberry-pi-3-b-mechanical-drawing.pdf): an 85 x 56 mm PCB, mounting centers at `(3.5, 3.5)`, `(61.5, 3.5)`, `(3.5, 52.5)`, and `(61.5, 52.5)` mm from the drawing's lower-left PCB corner, and four 2.75 +/- 0.05 mm PCB holes. UNO sources are detailed below.
+The source retains the published UNO hole coordinates, transformed with the board.
+UNO sources are detailed below. The ESP32 corner insets are draft design parameters,
+not dimensions obtained from a manufacturer drawing.
 
 ## Hardware ##
 
@@ -69,7 +109,8 @@ All dimensions are in millimeters. The tables below collect published mechanical
 
 | Hardware | Dimensions | Source / CAD basis |
 | --- | --- | --- |
-| Breadboard assembly | 145 x 165 | Measured by owner; height not supplied. |
+| Main breadboard assembly | 165 x 125 x 7 | Measured by owner. |
+| Power breadboard | 165 x 55 x 7 | Measured by owner; adapter extends behind the ramp. |
 | ELEGOO UNO R4 WiFi | Published board outline: 68.58 x 53.34; four 3.2 diameter mounting holes | Section 13, page 20 of the [datasheet supplied by ELEGOO](https://wiki.elegoo.com/oshw-getting-started-kits/1.6_uno_r4_wifi_data_sheet-english.zip). ELEGOO distributes the Arduino ABX00087 manual; mounting coordinates and full reference CAD are below. |
 | ESP32 development board | Published 30-pin, four-hole footprint body: 50.95 x 28.51; mounting grid 46.95 x 24.51; holes 3.0 diameter | [Community DevKit V1 mounting footprint](https://github.com/blueteamvillage/btv_dc32_badge/blob/4fcc86fca9896648e6a95be87f5168b89175896e/eda/camera_badge/lib_fp/0_local.pretty/ESP32_DEVKIT_V1_W_MOUNTING.kicad_mod). Candidate for the photographed layout, not a manufacturer identification; coordinates and associated STEP model are below. |
 | ELEGOO breadboard power supply | Published MB-V2 size: 53.34 x 35.56 (2.1 x 1.4 inches) | [Datasheet distributed in an archived ELEGOO kit](https://archive.org/download/ElegooStarterKit/elegoo.iso/Datasheet%2FELEGOO%20Uno%20Kit%20Breadboard%20Power%20Supply%20Module.pdf). Generic MB102 drawings differ; dimensions are separated below rather than mixed. |
@@ -248,7 +289,7 @@ The photographed unit is supported by its breadboard pins; the electrical pads a
 
 | Feature | Specification / observation |
 | --- | --- |
-| Overall footprint | **145 mm x 165 mm**, measured by owner |
+| Overall footprint | **165 mm x 125 mm**, measured by owner |
 | Construction | Three side-by-side terminal sections with center channels and red/blue-marked power rails, visible in the photograph |
 | Connection type | Reusable solderless sockets for component leads and jumper wires |
 | Height, exact model, and contact count | Not verified |
@@ -260,7 +301,7 @@ The photographed unit is supported by its breadboard pins; the electrical pads a
 - Mount through-hole components and header-equipped modules across terminal sections.
 - Distribute supply and ground through the power rails after checking continuity and polarity.
 
-Source: supplied hardware photographs and the owner's 145 mm x 165 mm measurement.
+Source: supplied hardware photographs and the owner's 165 mm x 125 mm measurement.
 
 ### ELEGOO UNO R4 WiFi Super Starter Kit ###
 

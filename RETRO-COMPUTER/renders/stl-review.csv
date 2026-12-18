@@ -1,0 +1,29 @@
+file,triangles,x_mm,y_mm,z_mm,watertight,consistent_winding,connected_bodies
+3-Key-Jack.stl,594,70.873,10.127,30.914,True,True,1
+LARGE_PRINTER/lower-body-complete.stl,67848,354.997,334.217,97.384,True,True,2
+LARGE_PRINTER/screen-frame-complete.stl,16556,242.61,189.494,209.83,False,True,1
+LARGE_PRINTER/upper-body-complete.stl,38330,355.004,240.549,199.849,True,True,2
+backplate-blank_PCBWay Community.stl,3424,129.6,56.6,21.736,True,True,1
+backplate-keystone-jack.stl,5132,129.598,56.598,21.734,True,True,1
+backplate-lattepanda-alpha-delta-caddy_PCBWay Community.stl,6810,77.951,13.844,115.186,True,True,1
+backplate-lattepanda-alpha-delta-exhaust_PCBWay Community.stl,6190,77.948,19.8,27.799,True,True,1
+backplate-lattepanda-alpha-delta_PCBWay Community.stl,6238,129.6,56.6,28.927,True,True,1
+backplate-power_PCBWay Community.stl,4196,129.6,56.6,21.736,True,True,1
+backplate-raspberrypi-caddy_PCBWay Community.stl,3348,77.997,15.5,87.971,True,True,1
+backplate-raspberrypi_PCBWay Community.stl,4284,129.6,56.6,30.229,True,True,1
+clamp_PCBWay Community.stl,748,20.0,7.0,20.0,True,True,1
+disk-drive-bay-cover_PCBWay Community.stl,1204,33.4,138.087,67.228,True,True,1
+disk-drive-caddy_PCBWay Community.stl,8528,53.4,140.165,157.237,True,True,1
+display-cutout-l_PCBWay Community.stl,5652,146.83,189.494,209.83,True,True,1
+display-cutout-r_PCBWay Community.stl,5452,95.78,189.494,209.83,True,True,1
+display-retainer_PCBWay Community.stl,2760,130.0,15.64,6.669,True,True,1
+lower-body-bl_PCBWay Community.stl,67848,354.997,334.217,97.384,True,True,2
+lower-body-br_PCBWay Community.stl,21002,177.5,88.43,156.734,True,True,1
+lower-body-tl_PCBWay Community.stl,9536,177.5,97.43,177.513,True,True,1
+lower-body-tr_PCBWay Community.stl,10200,177.5,97.43,177.513,True,True,1
+upper-body-bl-hook_PCBWay Community.stl,1782,172.113,13.0,14.789,True,True,1
+upper-body-bl_PCBWay Community.stl,2380,177.5,199.856,113.066,True,True,1
+upper-body-br-hook_PCBWay Community.stl,1782,172.113,13.0,14.789,True,True,1
+upper-body-br_PCBWay Community.stl,8646,177.5,199.856,113.066,True,True,1
+upper-body-tl_PCBWay Community.stl,10198,177.5,191.036,128.034,True,True,1
+upper-body-tr_PCBWay Community.stl,16926,177.5,191.036,128.034,True,True,1

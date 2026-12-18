@@ -1,0 +1,11 @@
+part,quantity,print_x_mm,print_y_mm,print_z_mm,watertight,connected_bodies,material_color
+lower-body-left,1,334.103,190.0,97.43,True,1,#c9bea6
+lower-body-right,1,334.103,190.0,97.43,True,1,#c9bea6
+upper-body-left,1,195.593,239.857,190.0,True,1,#c9bea6
+upper-body-right,1,195.593,239.857,190.0,True,1,#c9bea6
+centered-lcd-bezel,1,210.0,154.0,12.0,True,1,#383d42
+left-control-panel,1,48.0,154.0,2.0,True,1,#383d42
+right-dual-drive-panel,1,64.0,154.0,2.0,True,1,#383d42
+backplate-combined,1,312.0,60.0,10.114,True,1,#c9bea6
+keyboard-fascia-left,1,186.7,115.3,2.0,True,1,#c9bea6
+keyboard-fascia-right,1,186.7,115.3,2.0,True,1,#c9bea6
