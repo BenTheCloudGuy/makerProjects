@@ -26,7 +26,7 @@ Teach an introduction to electronics through hands-on learning about **tools, ha
 - Introduce the breadboard, jumper wires, multimeter, and USB connections.
 - Practice checking continuity, measuring resistance, and measuring DC voltage.
 - Follow the [multimeter demonstration plan](multimeter.md#demonstration-plan) for instructor demonstrations and participant exercises.
-- Introduce the code editor, PlatformIO, uploading, and the serial monitor.
+- Teach two ways to open, compile, and upload the same Arduino sketches: Arduino IDE 2 and VS Code with Arduino CLI. Use the [class software setup](../src/README.md#class-software-setup) to find the board, select its port, and check serial output.
 - Practice checking wiring with power disconnected before powering a circuit.
 
 ### 2. Hardware
@@ -68,12 +68,13 @@ These are candidates for the workshop, not completed projects or a finalized syl
 ## Open Planning Decisions
 
 - Audience age range, prior experience, and accessibility needs.
-- Workshop length and time allocated to each activity.
+- Time allocated to each activity within the three-hour workshop.
 - Individual work versus pairs, and the number of kits required.
 - Final project selection and component availability.
-- Computer setup, required libraries, and instructor preparation.
+- Confirm computer setup, required libraries, and instructor preparation for both class workflows.
 
 ## Teaching Materials
 
 - [Class development template](../deck/Class%20Development%20Template.docx)
-- [Class slide deck template](../deck/Class%20Slide%20Deck%20Template.pptx)
+- [Class slide deck template](../deck/deck.pptx)
+- [Workshop teaching deck](../deck/electronics-workshop.pptx): Getting Started, Sensors, Motors, Sound, and Switching, Infrared and RFID, and Circuit Parts and Driver Chips.

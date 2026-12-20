@@ -4,6 +4,24 @@ An introduction to electronics through hands-on learning about tools, hardware, 
 
 See the [workshop plan and project ideas](doc/plan.md) for learning goals, proposed activities, and planning decisions.
 
+The [component code examples](src/README.md) pair with the component slides in the [workshop teaching deck](deck/electronics-workshop.pptx).
+
+## Copilot in VS Code
+
+Open the `electronics-workshop` folder in VS Code. Use **Chat: Open Customizations** to check for the [workshop instructions](.github/copilot-instructions.md) and the custom agents below, then select an agent in Copilot Chat.
+
+| Agent | Try asking |
+| --- | --- |
+| [Workshop Firmware Builder](.github/agents/workshop-firmware.agent.md) | "Make the starter LED blink once per second and tell me what to check on the board." |
+| [Workshop Kit Builder](.github/agents/workshop-kit.agent.md) | "What measurements do I need to confirm the ESP32 mount before printing?" |
+| [Workshop Coach](.github/agents/workshop-coach.agent.md) | "Teach me to map the breadboard rails with a multimeter." |
+| [Workshop Deck Designer](.github/agents/workshop-deck.agent.md) | "Build a teaching deck from the PowerPoint template for the three-hour workshop." |
+| [Workshop Schematics](.github/agents/workshop-schematics.agent.md) | "Update the photoresistor slide using the ELEGOO wiring guide and the tilt-switch slide as the model." |
+| [Workshop Technical Explainer](.github/agents/workshop-technical-explainer.agent.md) | "Turn the blink example into a short talk track I can say while pointing at the UNO." |
+| [Workshop Prose Reviewer](.github/agents/workshop-prose-reviewer.agent.md) | "Remove canned phrasing from this draft without changing the technical facts." |
+
+The [workshop instructions](.github/copilot-instructions.md#review-the-writing-before-sending) call for a prose check before replies and edits. The reviewer can also be selected directly in Copilot Chat.
+
 ## Workshop Base and Box ##
 
 An open-top breadboard tray with an integrated rear **45-degree mounting ramp**.
